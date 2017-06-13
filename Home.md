@@ -1,3 +1,3 @@
 Welcome to the multivar wiki!
 
-https://teamtreehouse.com/workspaces/27484152
+https://github.com/arshinx/FE-NanoDegree-Plan/invitations
